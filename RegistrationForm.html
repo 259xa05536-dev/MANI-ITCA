@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        div{
+            margin: auto;
+            padding: 20px;
+            border-radius: 5px;
+            width: 300px;
+            border: 2px solid black;
+            align-content: center;
+            align-items: center;
+            background-color: aliceblue;
+        }
+        h4{
+            background-color: bisque;
+            text-align: center;
+        }
+        button{
+            text-align:center;
+        }
+    </style>
+</head>
+<body background="home.png">
+    <div>
+        <h4>Registration From</h4><br>
+        <form action="">
+            <label for="name" >Name:</label>
+            <input type="text" placeholder="enter name" name="name" id="name" minlength="3" maxlength="10" required><br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" placeholder="enter age" name="age" id="age" minlength="1" maxlength="2" required><br><br>
+
+            <label for="dob">DOB:</label>
+            <input type="date" name="dob" id="dob"><br><br>
+
+            <label for="mail" >E-Mail:</label>
+            <input type="text" placeholder="enter mail" name="age" id="age" minlength="6" maxlength="15" required><br><br>
+            
+            <label>Branch:</label>
+            <select>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>MEC</option>
+                <option>CIVIL</option>
+            </select><br><br>
+
+            <label for="pass" >Password:</label>
+            <input type="password" placeholder="enter password" name="age" id="age"  minlength="6" maxlength="15" required><br><br>
+            
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">Female<br><br>
+
+            <label>Hobbis:</label>
+            <input type="checkbox" name="reading" value="checkbox">Reading
+            <input type="checkbox" name="playing" value="checkbox">Playing<br><br>
+
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
